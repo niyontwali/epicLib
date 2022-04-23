@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.html",
   "scripts": {
-    "build": "tailwindcss -i ./src/input.css -o ./dist/main.css --watch"
+    "build": "node init && tailwindcss -i ./src/input.css -o ./dist/main.css --watch"
   },
   "keywords": [],
   "author": "",
